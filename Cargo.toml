@@ -1,0 +1,12 @@
+[package]
+name = "llm-model-selector"
+version = "0.1.0"
+edition = "2021"
+description = "Select the best LLM model based on task requirements and budget"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/llm-model-selector-rs"
+keywords = ["llm", "model", "selection", "routing", "agent"]
+categories = ["development-tools"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
